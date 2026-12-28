@@ -5,18 +5,18 @@
     <link>https://github.com/busanmarine/JLPT_N5</link>
     <atom:link href="https://raw.githubusercontent.com/busanmarine/JLPT_N5/main/n5/feed.xml" rel="self" type="application/rss+xml" />
     <language>ko</language>
-    <description>JLPT N5 수준의 일본어 어휘와 회화를 상황별로 익히는 시리즈 (전 24편 예정). Part01부터 차례대로 듣습니다.</description>
+    <description>JLPT N5 수준의 일본어 어휘와 회화를 상황별로 익히는 시리즈 (전 24편 예정). Part 01부터 차례대로 듣습니다.</description>
     <itunes:author>부산마린</itunes:author>
     <itunes:type>serial</itunes:type>
     <itunes:category text="Education"><itunes:category text="Language Learning" /></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <lastBuildDate>Mon, 28 Dec 2026 14:15:00 +0900</lastBuildDate>
     <item>
-      <title>JLPT N5 일본어 Part01 인사와 자기소개</title>
+      <title>JLPT N5 일본어 Part 01 인사와 자기소개</title>
       <link>https://github.com/busanmarine/JLPT_N5/blob/main/n5/n5-01.mp3</link>
       <guid isPermaLink="false">japan-n5-n5-01</guid>
       <pubDate>Mon, 28 Dec 2026 09:10:00 +0900</pubDate>
-      <description>JLPT N5 일본어 Part01 인사와 자기소개 — 인사말과 자기소개 표현</description>
+      <description>JLPT N5 일본어 Part 01 인사와 자기소개 — 인사말과 자기소개 표현</description>
       <enclosure url="https://raw.githubusercontent.com/busanmarine/JLPT_N5/main/n5/n5-01.mp3" length="6091509" type="audio/mpeg" />
       <itunes:duration>599</itunes:duration>
       <itunes:episode>1</itunes:episode>
