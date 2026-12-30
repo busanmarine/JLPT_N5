@@ -10,7 +10,7 @@
     <itunes:type>serial</itunes:type>
     <itunes:category text="Education"><itunes:category text="Language Learning" /></itunes:category>
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Tue, 29 Dec 2026 09:40:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:35:00 +0900</lastBuildDate>
     <item>
       <title>JLPT N5 일본어 Part 01 인사와 자기소개</title>
       <link>https://github.com/busanmarine/JLPT_N5/blob/main/n5/n5-01.mp3</link>
@@ -32,6 +32,18 @@
       <enclosure url="https://raw.githubusercontent.com/busanmarine/JLPT_N5/main/n5/n5-02.mp3" length="14747949" type="audio/mpeg" />
       <itunes:duration>614</itunes:duration>
       <itunes:episode>2</itunes:episode>
+      <itunes:season>1</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
+    <item>
+      <title>JLPT N5 일본어 Part 03 시간 날짜</title>
+      <link>https://github.com/busanmarine/JLPT_N5/blob/main/n5/n5-03.mp3</link>
+      <guid isPermaLink="false">japan-n5-n5-03</guid>
+      <pubDate>Wed, 30 Dec 2026 11:35:00 +0900</pubDate>
+      <description>JLPT N5 일본어 Part 03 시간 날짜 — 시간과 날짜 표현</description>
+      <enclosure url="https://raw.githubusercontent.com/busanmarine/JLPT_N5/main/n5/n5-03.mp3" length="15016365" type="audio/mpeg" />
+      <itunes:duration>625</itunes:duration>
+      <itunes:episode>3</itunes:episode>
       <itunes:season>1</itunes:season>
       <itunes:episodeType>full</itunes:episodeType>
     </item>
